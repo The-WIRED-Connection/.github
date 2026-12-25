@@ -1,0 +1,24 @@
+/* The WIRED • Save as wired-rose.css in your desktop skins folder. */
+@theme {
+    name: "وردي";
+    name-en: "Wired Rose";
+    dark: true;
+    extends: catppuccin;
+
+    bg: #18192e;
+    fg: #fff1f5;
+    muted: #101122;
+    muted-fg: #c1c5e0;
+    border: #373958;
+    input: #30324f;
+    custom: #ff91b7;
+    primary: #ff91b7;
+    primary-fg: #261527;
+    secondary: #3c4271;
+    secondary-fg: #ffe9db;
+    accent: #2c3161;
+    accent-fg: #fff1f5;
+    ring: #ff91b7;
+    destructive: #f58989;
+}
+
